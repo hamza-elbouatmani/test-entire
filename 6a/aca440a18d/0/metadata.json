@@ -1,0 +1,49 @@
+{
+  "cli_version": "0.5.0",
+  "checkpoint_id": "6aaca440a18d",
+  "session_id": "264bdacc-645e-4faf-9dfc-94e8bc04d022",
+  "strategy": "manual-commit",
+  "created_at": "2026-03-13T14:56:27.145484Z",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "files_touched": [
+    ".gitignore",
+    "README.md",
+    "eslint.config.js",
+    "index.html",
+    "package-lock.json",
+    "package.json",
+    "public/favicon.svg",
+    "public/icons.svg",
+    "src/App.css",
+    "src/App.jsx",
+    "src/assets/hero.png",
+    "src/assets/react.svg",
+    "src/assets/vite.svg",
+    "src/index.css",
+    "src/main.jsx",
+    "vite.config.js"
+  ],
+  "agent": "Claude Code",
+  "model": "claude-sonnet-4-6",
+  "turn_id": "9779023b560d",
+  "token_usage": {
+    "input_tokens": 11,
+    "cache_creation_tokens": 7656,
+    "cache_read_tokens": 133251,
+    "output_tokens": 1069,
+    "api_call_count": 9
+  },
+  "session_metrics": {
+    "turn_count": 1
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-03-13T14:56:27.127395Z",
+    "agent_lines": 3209,
+    "human_added": 92,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 3301,
+    "agent_percentage": 97.21296576794911
+  }
+}

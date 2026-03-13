@@ -1,0 +1,40 @@
+{
+  "cli_version": "0.5.0",
+  "checkpoint_id": "6aaca440a18d",
+  "strategy": "manual-commit",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "files_touched": [
+    ".gitignore",
+    "README.md",
+    "eslint.config.js",
+    "index.html",
+    "package-lock.json",
+    "package.json",
+    "public/favicon.svg",
+    "public/icons.svg",
+    "src/App.css",
+    "src/App.jsx",
+    "src/assets/hero.png",
+    "src/assets/react.svg",
+    "src/assets/vite.svg",
+    "src/index.css",
+    "src/main.jsx",
+    "vite.config.js"
+  ],
+  "sessions": [
+    {
+      "metadata": "/6a/aca440a18d/0/metadata.json",
+      "transcript": "/6a/aca440a18d/0/full.jsonl",
+      "content_hash": "/6a/aca440a18d/0/content_hash.txt",
+      "prompt": "/6a/aca440a18d/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 11,
+    "cache_creation_tokens": 7656,
+    "cache_read_tokens": 133251,
+    "output_tokens": 1069,
+    "api_call_count": 9
+  }
+}
